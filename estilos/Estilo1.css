@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0px;
+}
+.padre{
+    margin: 5px;
+    background-color: darkcyan;
+    padding: 5px;
+}
+.titulo {
+    background-color: firebrick;
+    font-family: 'Courier New';
+    text-align: center;
+    padding: 15px;
+    color: aquamarine;
+}
+.titulo li a{
+    text-decoration: none;
+    color: azure;
+}
+.titulo li{
+    display: inline;
+    padding: 15px;
+}
+.contenido{
+    margin: 5px;
+    background-color: crimson;
+    text-align: center;
+    font-family: 'Trebuchet MS';
+    color: rgb(236, 132, 153);
+    height: 400px;
+}
+.pie{
+    margin: 5px;
+    background-color: burlywood;
+    padding: 5px;
+    font-family: 'Lucida Sans Unicode';
+    color: lightslategray;
+}
+img{
+    width: 250px;
+}
